@@ -29,9 +29,6 @@
   hardware.cpu.intel.updateMicrocode = true;
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
-  services.xserver.videoDrivers = [ "nvidia" ];
-  hardware.nvidia.open = true;
-  hardware.nvidia.modesetting.enable = true;
 
   # Keep the supplied XFCE desktop and Niri Wayland session.
   services.xserver.enable = true;
@@ -98,8 +95,11 @@
     lutris
     heroic
     protonup-qt
-    btrfs-progs
-    nvtopPackages.nvidia
+    niri
+    vesktop
+    cava
+    lavat
+    kew
   ];
 
   system.stateVersion = "26.05";
